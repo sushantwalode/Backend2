@@ -1,0 +1,5 @@
+# hamne isliye banya taki hamara node server me jo bhi changes karenge wo automatically reflect ho jayega without restarting the server again and again.
+# iske liye hamne nodemon package install kiya hai.
+
+node_modules
+.env

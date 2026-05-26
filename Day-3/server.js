@@ -1,4 +1,4 @@
-// first ham npm init -y ye karna hai
+// first ham npm init -y ye server start karna hai
 // uske baad npm install express karna hai
 
 const express = require("express")
@@ -33,4 +33,4 @@ app.listen(3000,()=>{
 
 // 3.5 What is REST API.
 
-// 3.6 Creating moni Project with REST API.
+// 3.6 Creating mini task with REST API.

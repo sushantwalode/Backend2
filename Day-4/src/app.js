@@ -8,14 +8,9 @@ const express = require("express")
 
 const app = express() //server create ho jata hai
 
-app.use(express.json()) //middilware use karna padta hai taki hum json data bhej sake server ko
+app.use(express.json()) //middilware use karna padta hai taki hum json data bhej sake server ko    
 
-const notes = [
-    // {
-    //     title:"test title 1",
-    //     description:"test description 1"
-    // }
-]
+const notes = []
 
 app.get("/",(req,res)=>{
     res.send("Hello Backend 2")
@@ -42,7 +37,7 @@ app.get("/notes",(req,res)=>{
 /*request.params */
 /*delete/notes/:index */
 app.delete("/notes/:index",(req,res)=>{
-    delete notes[req.params.index]; // : used for dynamic route
+    delete notes[req.params.index]; // (:) used for dynamic route
     // req.param ham tab use karte hai jab data kam hota hai aur req.body ham tab use karte hai jab data jyada hota hai 
     res.send("Notes Deleted Successfully")
 })
